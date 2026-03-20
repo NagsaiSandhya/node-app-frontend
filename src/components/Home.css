@@ -1,0 +1,11 @@
+.row{
+    display:flex;
+    justify-content:center;
+      flex-wrap: wrap;
+    padding:5px;
+}
+.box{
+    margin:5px;
+    padding:3px;
+    border:1px sloid grey
+}
